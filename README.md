@@ -42,4 +42,4 @@ The test binaries used MSVC 14.44 and NDK r29.
 This project uses C++23. Build the Chollima target in Release mode.
 
 The mod ID is vxmdq.chollima. User images and saved presets stay on the device.
-Development included AI-assisted code generation.
+Developed with AI assistance.
