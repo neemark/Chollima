@@ -1,3 +1,8 @@
+# 1.17.0
+
+- Separate motion sampling, settings, rendering and Garage controls.
+- Reset Echo history when the level clock rewinds.
+
 # 1.16.4
 
 - Renamed the mod to Chollima. Existing settings, palettes and photos are imported on first use.

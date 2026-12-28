@@ -1,10 +1,9 @@
+#include "EffectSchema.hpp"
 #pragma once
 #include "EffectTabs.hpp"
 
 // Keep the original a/b keys and file names for existing profiles.
 namespace looks {
-constexpr char const* keys[]={"primary","secondary","glow"};
-constexpr char const* modes[]={"Off","Rainbow","HSV Wheel","Rainbow","Texture","Static Square","Static Circle","Echo","Metal"};
 constexpr char const* switches[]={"reverse","pause","hard","fade","pinned","photo-rotate"};
 
 void save(std::string const& prefix){

@@ -1,6 +1,7 @@
 {
-  "geode":"6.1.0","gd":{"win":"2.2091","android":"2.2091"},"id":"vxmdq.chollima","version":"v1.16.4",
+  "geode":"6.1.0","gd":{"win":"2.2091","android":"2.2091"},"id":"vxmdq.chollima","version":"v1.17.0",
   "name":"Chollima","developer":"vxmdq","description":"Create custom gradients for Color 1, Color 2 and Glow. Preview them in the Garage and save your favorite palettes.",
+  "links":{"source":"https://github.com/neemark/Chollima"},
   "tags":["customization","offline"],
   "settings":{
     "enabled":{"type":"bool","name":"Enable Chollima","default":true},
