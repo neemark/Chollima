@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.25)
+project(Chollima VERSION 1.16.4 LANGUAGES C CXX)
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_library(Chollima SHARED main.cpp)
+add_subdirectory("$ENV{GEODE_SDK}" geode)
+target_compile_definitions(Chollima PRIVATE GEODE_MOD_ID="vxmdq.chollima")
+setup_geode_mod(Chollima DONT_INSTALL)
